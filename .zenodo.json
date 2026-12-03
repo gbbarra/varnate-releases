@@ -4,7 +4,8 @@
   "description": "<p>Prebuilt binaries of Varnate, a fast functional annotator for VCF variants written in Rust: Sequence Ontology consequences, HGVS.c/HGVS.p nomenclature, and loss-of-function/NMD predictions, with annotation databases built from GTF/GFF3/RefSeq files and a reference FASTA.</p><p>A personal project, written with substantial help from AI coding assistants; check its output before relying on it. Free for noncommercial use under the PolyForm Noncommercial License 1.0.0, with an additional permission for research intended for publication by any organization. Not a medical device.</p>",
   "creators": [
     {
-      "name": "Barra, Gustavo Barcelos"
+      "name": "Barra, Gustavo Barcelos",
+      "orcid": "0000-0002-2136-3471"
     }
   ],
   "license": "polyform-noncommercial-1.0.0",
