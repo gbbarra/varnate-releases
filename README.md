@@ -75,4 +75,4 @@ to make clinical decisions.
 If Varnate helps your work, please cite it:
 
 > Barra, G.B. Varnate: variant annotator, version 0.2.3 [Software]. Zenodo,
-> 2026. https://doi.org/10.5281/zenodo.XXXXXXX
+> 2026. https://doi.org/10.5281/zenodo.24766245
